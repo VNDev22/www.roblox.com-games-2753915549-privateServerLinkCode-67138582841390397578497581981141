@@ -1,9 +1,0 @@
-{
-  "name": "boatloaf",
-  "version": "1.0.0",
-  "description": "BoatLoaf access portal",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  }
-}
