@@ -24,15 +24,18 @@ body{min-height:100vh}
 .logo{
     display:flex;
     align-items:center;
+    justify-content:center;
     text-decoration:none;
-    white-space:nowrap;
+    flex-shrink:0;
 }
 
 .logo img{
-    width:131px;
-    height:33px;
-    object-fit:contain;
     display:block;
+    width:120px;
+    height:auto;
+    max-height:35px;
+    object-fit:contain;
+    object-position:center;
 }
 .nav{display:flex;gap:clamp(16px,4vw,55px);align-items:center}
 .nav a{color:#f5f5f6;text-decoration:none;font-weight:700;font-size:15px}
